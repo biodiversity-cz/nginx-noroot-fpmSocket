@@ -1,4 +1,4 @@
-FROM ghcr.io/nginx/nginx-unprivileged:trixie@sha256:4ac6145e433b1adc0880714fe3402680f5e599f1a264148253d6a94a4c000776
+FROM ghcr.io/nginx/nginx-unprivileged:trixie@sha256:7927738224266bab96cffa83e8dd1c97c9a31322195671c3654323dd240a8f77
 
 MAINTAINER Petr Novotný <novotp@natur.cuni.cz>
 LABEL org.opencontainers.image.source=https://github.com/biodiversity-cz/nginx-noroot-fpmSocket
